@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <id>https://tanzmittraum.github.io/de/feed.xml</id>
+  <title>Taowei Gao · Atom-Feed</title>
+  <link rel="self" href="https://tanzmittraum.github.io/de/feed.xml"/>
+  <link rel="alternate" href="https://tanzmittraum.github.io/de/" type="text/html"/>
+  <author><name>Taowei Gao</name></author>
+  <updated>2026-12-08T00:11:56+08:00</updated>
+  
+</feed>

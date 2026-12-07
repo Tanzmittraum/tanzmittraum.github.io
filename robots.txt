@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tanzmittraum.github.io/sitemap.xml
